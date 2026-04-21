@@ -1,0 +1,25 @@
+{
+  "name": "nodejs_battery_sim",
+  "version": "1.0.0",
+  "description": "",
+  "main": "simulator.js",
+  "scripts": {
+    "start:simulator": "node simulator.js",
+    "start:client": "node client.js",
+    "start:api": "node api.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.32.1",
+  "dependencies": {
+    "express": "^5.2.1",
+    "modbus-serial": "^8.0.25",
+    "ws": "^8.20.0",
+    "yaml": "^2.8.3"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.4"
+  }
+}
